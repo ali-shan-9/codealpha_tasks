@@ -1,0 +1,8 @@
+{
+  "model": "deep",
+  "augment": false,
+  "test_accuracy": 0.9937000274658203,
+  "test_loss": 0.042459867894649506,
+  "n_train": 60000,
+  "n_test": 10000
+}

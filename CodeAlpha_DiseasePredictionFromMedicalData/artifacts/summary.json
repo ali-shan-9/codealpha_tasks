@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "breast_cancer",
+    "best_model": "Logistic Regression",
+    "best_roc_auc": 0.996,
+    "best_f1": 0.9512,
+    "n_samples": 569,
+    "n_features": 30
+  },
+  {
+    "dataset": "heart_disease",
+    "best_model": "Logistic Regression",
+    "best_roc_auc": 0.8982,
+    "best_f1": 0.8,
+    "n_samples": 1000,
+    "n_features": 13
+  },
+  {
+    "dataset": "diabetes",
+    "best_model": "Logistic Regression",
+    "best_roc_auc": 0.9388,
+    "best_f1": 0.9179,
+    "n_samples": 1000,
+    "n_features": 8
+  }
+]

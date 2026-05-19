@@ -1,0 +1,4 @@
+dataset,best_model,best_roc_auc,best_f1,n_samples,n_features
+breast_cancer,Logistic Regression,0.996,0.9512,569,30
+heart_disease,Logistic Regression,0.8982,0.8,1000,13
+diabetes,Logistic Regression,0.9388,0.9179,1000,8

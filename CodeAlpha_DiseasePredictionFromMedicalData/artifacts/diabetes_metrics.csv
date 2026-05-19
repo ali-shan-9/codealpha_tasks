@@ -1,0 +1,5 @@
+model,precision,recall,f1,roc_auc
+Logistic Regression,0.9179,0.9179,0.9179,0.9388
+Random Forest,0.8913,0.9179,0.9044,0.9141
+SVM (RBF),0.8777,0.9104,0.8938,0.9333
+XGBoost,0.8806,0.8806,0.8806,0.911

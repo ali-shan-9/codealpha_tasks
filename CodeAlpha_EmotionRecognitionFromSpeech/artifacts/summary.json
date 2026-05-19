@@ -1,0 +1,15 @@
+{
+  "model": "mlp",
+  "feature_type": "aggregated",
+  "test_accuracy": 1.0,
+  "test_loss": 0.03699790686368942,
+  "classes": [
+    "angry",
+    "calm",
+    "fearful",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "n_samples": 720
+}

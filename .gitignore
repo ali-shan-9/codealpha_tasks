@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Project-specific bulky generated files
+# (regeneratable from the source code — don't bloat the repo)
+CodeAlpha_EmotionRecognitionFromSpeech/synthetic_audio/
+
+# Internal planning / scripts (kept local, not part of submission)
+video_scripts/
+
+# The assignment PDF (keep local, don't republish)
+Machine Learning Tasks*.pdf
+
+# Claude Code internal
+.claude/
