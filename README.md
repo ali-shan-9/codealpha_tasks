@@ -4,8 +4,9 @@ This repository contains my complete submission for the **CodeAlpha Machine Lear
 
 ## 👤 Author
 
-**Muhammad Nouman**
-📧 muhmmadnouman945@gmail.com
+**Ali Shan**
+🐙 GitHub: [@ali-shan-9](https://github.com/ali-shan-9)
+🎓 Undergraduate AI Engineer — University of Kotli Azad Jammu and Kashmir
 
 ## 📂 Task Index
 
@@ -109,7 +110,9 @@ CodeAlpha_<TaskName>/
 
 ## 📞 Contact
 
-- **Email:** muhmmadnouman945@gmail.com
+- **Email:** alishan7321@gmail.com
+- **Phone:** +92 310 9053099
+- **GitHub:** [@ali-shan-9](https://github.com/ali-shan-9)
 - **LinkedIn:** [Add your LinkedIn URL]
 
 ---
