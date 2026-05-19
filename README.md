@@ -113,7 +113,8 @@ CodeAlpha_<TaskName>/
 - **Email:** alishan7321@gmail.com
 - **Phone:** +92 310 9053099
 - **GitHub:** [@ali-shan-9](https://github.com/ali-shan-9)
-- **LinkedIn:** [Add your LinkedIn URL]
+- **LinkedIn:** [Ali Shan](https://www.linkedin.com/in/ali-shan-325563230/)
+- **Upwork:** [Hire me on Upwork](https://www.upwork.com/freelancers/~01370453fe8cc31af9)
 
 ---
 
